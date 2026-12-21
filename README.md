@@ -1,7 +1,7 @@
 <!-- ============================== HERO ============================== -->
 <div align="center">
 
-<img src="./assets/banner.svg" alt="Jason Momanyi: web apps, maps and offensive security" width="100%">
+<img src="./assets/banner.svg" alt="Jason Momanyi:apps, web apps, maps and offensive security" width="100%">
 
 <a href="https://github.com/JasonMomanyi">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=22E4FF&center=true&vCenter=true&width=820&height=55&lines=Hi+User!+👋;⚡+Hi,+I'm+@JasonMomanyi;Welcome+To+My+Github+page!;Webapp+Development;Pentesting+%26+Offensive+Sec;Hacking+Android+Applications;Coding,+Anime+%26+Vulnerabilities;Building+maps,+bots+%26+exploits" alt="Typing SVG">
@@ -27,7 +27,7 @@
       <br>
       <a href="https://github.com/JasonMomanyi"><img src="https://komarev.com/ghpvc/?username=JasonMomanyi&label=Profile%20views&color=8B5CF6&style=for-the-badge" alt="Profile views counter"></a>
       <br>
-      <img src="https://img.shields.io/github/followers/JasonMomanyi?style=for-the-badge&logo=github&logoColor=white&color=FF4D8D&labelColor=0A0E27" alt="GitHub followers">
+      <img src="https://img.shields.io/github/followers/JasonMomanyi?style=for-the-badge&logo=github&logoColor=white&color=FF4D8D&labelColor=0A0E27" alt="myFLEET">
     </td>
     <td align="center" width="210">
       <img alt="gif" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZTloYng4M2ZzaTBqeHc1MjFibTFpb2M2MTE1NzduMXp2bTIyZ2h2eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/11NWkdLdD1MAkE/giphy.webp" width="190">
@@ -165,7 +165,7 @@
 <br>
 
 <!-- ============================ PIPELINE ============================ -->
-<h3 align="center">How a map ships</h3>
+<h3 align="center">map ships</h3>
 
 ```mermaid
 flowchart LR
@@ -212,10 +212,7 @@ flowchart LR
 <!-- ============================ TELEMETRY ============================ -->
 <h2 align="center">Live telemetry</h2>
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JasonMomanyi&show_icons=true&hide_border=true&bg_color=0A0E27&title_color=22E4FF&icon_color=8B5CF6&text_color=C7D0FF" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JasonMomanyi&layout=compact&hide_border=true&bg_color=0A0E27&title_color=22E4FF&text_color=C7D0FF" alt="Top languages">
-</p>
+
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=JasonMomanyi&hide_border=true&background=0A0E27&ring=8B5CF6&fire=FF4D8D&currStreakLabel=22E4FF&currStreakNum=FFFFFF&sideNums=FFFFFF&sideLabels=C7D0FF&dates=8F9BD6" alt="Contribution streak">
@@ -225,13 +222,7 @@ flowchart LR
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=JasonMomanyi&bg_color=0A0E27&color=22E4FF&line=8B5CF6&point=FF4D8D&area=true&area_color=8B5CF6&hide_border=true" width="95%" alt="Contribution activity graph">
 </p>
 
-<details>
-<summary><b>🏆 Trophy cabinet</b></summary>
-<br>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=JasonMomanyi&theme=onedark&no-frame=true&no-bg=true&column=7&margin-w=10" alt="GitHub trophies">
-</p>
-</details>
+
 
 <br>
 
@@ -283,17 +274,13 @@ $ sudo rm -rf /boredom
 
 <p align="center">
   <a href="https://t.me/+254799884226"><img src="https://img.shields.io/badge/Telegram-Message_me-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://discord.com/users/1092210946547654730"><img src="https://img.shields.io/badge/Discord-ID_1092210946547654730-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://discord.com/users/1092210946547654730"><img src="https://img.shields.io/badge/Discord?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 </p>
 
-<!-- Second Telegram link from the old README, kept in case you want it back: https://t.me/+254747463828 -->
+
 
 <!-- ============================== FOOTER ============================== -->
 <p align="center">
   <img src="./assets/footer.svg" width="100%" alt="Thanks for stopping by">
 </p>
 
-<!---
-JasonMomanyi/JasonMomanyi is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
